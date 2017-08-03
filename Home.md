@@ -1,1 +1,1 @@
-Welcome to the java01 wiki!
+Welcome to the wiki!
